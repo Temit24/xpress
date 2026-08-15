@@ -189,9 +189,6 @@ body {
   margin-left: 536px;
 }
 
-/* ============================================================ */
-/* ===== АДАПТИВНОСТЬ (по подобию первого файла) ===== */
-
 @media (max-width: 1240px) {
   .header {
     padding: 20px 30px 40px;
@@ -252,13 +249,26 @@ body {
   }
 
   .sale {
+    width: 90px;
+    height: 50px;
     margin-left: 0;
-    margin-top: 20px;
-    margin-right: 20px;
+    margin-top: 10px;
+    margin-right: 10px;
+    padding: 5px 10px;
+    border-radius: 100px;
+  }
+
+  .offer {
+    font-size: 10px;
+  }
+
+  .off {
+    font-size: 16px;
   }
 
   .triangle {
     margin-left: 0;
-    margin-right: 30px;
+    margin-right: 15px;
+    border-width: 22px 11px 0 0;
   }
 }
